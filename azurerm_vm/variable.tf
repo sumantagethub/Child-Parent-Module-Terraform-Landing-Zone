@@ -1,0 +1,2 @@
+# variable "windowvm"{}
+variable "linuxvmos"{}
